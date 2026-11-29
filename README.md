@@ -1,6 +1,6 @@
 # ekvm
 
-Switch a Samsung Smart Monitor between a Mac and a Windows PC with **Control–Option–3** on the Mac. Video input changes go over HDMI-CEC.
+Switch HDMI inputs with a keyboard shortcut.
 
 [Download the macOS beta](https://github.com/droppedoutofcontext/ekvm-downloads/releases/tag/v0.2.0-beta.1) · [Report compatibility or request support](https://github.com/droppedoutofcontext/ekvm-downloads/issues/new)
 
